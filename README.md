@@ -1,4 +1,4 @@
-This 
+
 
 # Loan EMI Calculator
 
