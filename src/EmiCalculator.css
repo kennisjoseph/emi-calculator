@@ -1,0 +1,167 @@
+.emi {
+  --bg: #ffffff;
+  --ink: #14263d;
+  --line: #c5d0de;
+  --principal: #1f5fbf;
+  --interest: #e3a21a;
+  --bad: #b42318;
+  --panel: #eef3f9;
+  box-sizing: border-box;
+  max-width: 420px;
+  margin: 24px auto;
+  padding: 24px;
+  background: var(--bg);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  font-family: system-ui, sans-serif;
+}
+
+.emi * {
+  box-sizing: border-box;
+}
+
+.emi h1 {
+  margin: 0 0 20px;
+  font-size: 1.35rem;
+}
+
+.emi-field {
+  margin-bottom: 14px;
+}
+
+.emi-field label {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 600;
+}
+
+.emi-input {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.emi-input:focus-within {
+  outline: 2px solid var(--principal);
+}
+
+.emi-input input {
+  flex: 1;
+  min-width: 0;
+  padding: 10px 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+}
+
+.emi-invalid {
+  border-color: var(--bad);
+}
+
+.emi-error {
+  margin: 4px 0 0;
+  color: var(--bad);
+  font-size: 0.85rem;
+}
+
+.emi-units {
+  display: flex;
+  gap: 8px;
+}
+
+.emi-units button {
+  padding: 6px 14px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.emi-units button[aria-pressed="true"] {
+  background: var(--principal);
+  border-color: var(--principal);
+  color: #fff;
+}
+
+.emi-result {
+  margin-top: 20px;
+  padding: 18px;
+  background: var(--panel);
+  border-radius: 8px;
+}
+
+.emi-result p {
+  margin: 0;
+}
+
+.emi-result strong {
+  display: block;
+  font-size: 2.2rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.emi-bar {
+  height: 10px;
+  margin: 12px 0;
+  background: var(--interest);
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.emi-bar i {
+  display: block;
+  height: 100%;
+  background: var(--principal);
+}
+
+.emi dl {
+  margin: 0;
+}
+
+.emi dl div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 4px 0;
+}
+
+.emi dt b {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin-right: 8px;
+  border-radius: 2px;
+}
+
+.emi-key-principal {
+  background: var(--principal);
+}
+
+.emi-key-interest {
+  background: var(--interest);
+}
+
+.emi dd {
+  margin: 0;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-color-scheme: dark) {
+  .emi {
+    --bg: #101a29;
+    --ink: #e6edf7;
+    --line: #34455c;
+    --principal: #3b7ddd;
+    --bad: #ff8a80;
+    --panel: #182537;
+  }
+}
